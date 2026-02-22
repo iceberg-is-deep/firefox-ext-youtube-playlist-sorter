@@ -1,0 +1,45 @@
+{
+  "name": "Playlist Sorter for YouTube",
+  "version": "1.0.4",
+  "description": "Sort YouTube playlist videos alphabetically by title",
+  "icons": {
+    "16": "images/icon16.png",
+    "32": "images/icon32.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://accounts.google.com/",
+    "https://www.googleapis.com/",
+    "http://localhost/*"
+  ],
+  "action": {
+    "default_icon": {
+      "19": "images/icon19.png",
+      "38": "images/icon38.png"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "manifest_version": 3,
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-playlist-sorter@byuserforuser.com",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
